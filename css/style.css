@@ -1,0 +1,125 @@
+.navbar-custom {
+    background-color: #631263 !important;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    padding: 10px !important;
+    height: 10vh !important;
+}
+
+.navbar-custom .navbar-brand, 
+.navbar-custom .nav-link {
+    color: white !important;
+}
+
+.quiz-navbar{
+    background-color: #631263 !important;
+}
+
+
+.logout-btn {
+    background-color: transparent;
+    color: white !important;
+    border: 2px solid rgba(255, 255, 255, 0.7);
+    padding: 6px 18px;
+    border-radius: 30px; 
+    font-weight: 500;
+    transition: all 0.3s ease; 
+    text-decoration: none;
+    font-size: 0.9rem;
+}
+
+
+.logout-btn:hover {
+    background-color: #ffffff; 
+    border-color: #631263;
+    color: #000 !important;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    transform: translateY(-2px); 
+}
+
+
+.logout-btn:active {
+    transform: translateY(0);
+}
+
+
+.btn-start-quiz {
+    background-color: #631263; 
+    color: #ffffff !important; 
+    border: none;
+    font-weight: 600;
+    padding: 12px 20px;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+    text-transform: uppercase;
+}
+
+.btn-start-quiz:hover {
+    background-color: #8d1b8d; 
+    box-shadow: 0 4px 15px rgba(222, 7, 255, 0.4);
+    transform: translateY(-2px);
+}
+
+.btn-dashboard {
+    background-color: #631263 !important; 
+    color: white !important;
+    padding: 10px 25px;
+    border-radius: 8px;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    border: none;
+    transition: all 0.3s ease;
+}
+
+.btn-dashboard:hover {
+    background-color: #4a0d4a !important; 
+    box-shadow: 0 4px 15px rgba(99, 18, 99, 0.3);
+    transform: translateY(-2px);
+}
+
+.btn-auth {
+    background-color: #631263 !important;
+    border-color: #631263 !important;
+    color: white !important;
+    font-weight: 600;
+    padding: 10px;
+    transition: all 0.3s ease;
+}
+
+.btn-auth:hover {
+    background-color: #4a0d4a !important; 
+    border-color: #4a0d4a !important;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+@media (min-width: 768px) {
+    .btn-start-quiz, .btn-dashboard {
+        width: auto; 
+        padding: 12px 30px;
+    }
+    
+    .navbar-custom {
+        height: 10vh !important; 
+    }
+}
+
+/* --- Small Mobile Fixes (Screens smaller than 480px) --- */
+@media (max-width: 480px) {
+    .navbar-brand {
+        font-size: 1rem !important;
+    }
+    
+    .logout-btn {
+        padding: 4px 12px;
+        font-size: 0.8rem;
+    }
+    
+    .container {
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+}
+
+.logout-btn:active {
+    transform: translateY(0);
+}
