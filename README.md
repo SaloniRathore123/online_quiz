@@ -104,4 +104,6 @@ This project is developed and run locally using **XAMPP**, which bundles Apache,
 ## How It Works
 
 - `quiz.php` redirects anyone who isn't logged in back to `index.php`.
-- Questions are fetched with `SELECT * FROM questions ORDER BY RAND() LIMIT 10`, so each attempt is
+- Questions are fetched with `SELECT * FROM questions ORDER BY RAND() LIMIT 10`, so each attempt is different.
+- Each question's ID is submitted along with the chosen option, and `result.php` checks the answers against the correct ones stored in the database.
+- The countdown timer is handled client-side in JavaScript and submits the form automatically at 00:00.
